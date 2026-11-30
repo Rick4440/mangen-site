@@ -31,7 +31,7 @@ cover_changes: 原创文字与几何图形，未使用第三方图片素材。
 
 ## 先查星期五与上车方向
 
-[长电巴士冬季时刻](https://www.nagadenbus.co.jp/express/winter/shigakogen/)列2027年1月8日至3月19日每周五运行，2026年12月1日起接受预约。夜班21:00从长野站东口出发，长野站东口以外的停靠点为下车专用。[运营方PDF](https://www.nagadenbus.co.jp/common/document/express/winter/sigakogen-express2026.pdf)用星号标出预约限定列，另有周六等日子的增加班，不是同一个产品。先按自己的星期查座位，再安排去长野的前段；查到开售不是已经有位。买票时不要把从东京出发的夜行巴士「雪物語」当作同一班。
+[长电巴士冬季时刻](https://www.nagadenbus.co.jp/express/winter/shigakogen/)列2027年1月8日至3月19日每周五运行，2026年12月1日起接受预约。夜班21:00从长野站东口出发，长野站东口以外的停靠点为下车专用。[运营方PDF](https://www.nagadenbus.co.jp/common/document/express/winter/sigakogen-express2026.pdf)用星号标出预约限定列，另有周六等日子的增加班，不是同一个产品。请从[预约查余位](https://www.highwaybus.com/gp/reservation/rsvPlanList?lineId=390)按日期查这趟车，再安排去长野的前段。运营方冬季总页里的宣传单可能仍是上一雪季，不拿它的日期下单；开售也不代表有余位。买票时不要把从东京出发的夜行巴士「雪物語」当作同一班。
 
 ## 旅馆地址要换成具体站名
 
