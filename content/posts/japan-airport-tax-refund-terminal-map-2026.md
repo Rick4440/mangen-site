@@ -29,11 +29,9 @@ cover_changes: 原创文字与几何图形，未使用第三方图片素材。
 在东京或大阪买完东西，离境当天不要一进大厅就交箱子。先查机票上最后一个日本出境机场和航站楼，带着护照及这次登记的商品去海关确认。路牌上两处都可能写 TAX REFUND：一个扫护照判定是否要验货，一个是给部分门店领取日元现金的地方。
 
 ## 成田：跟着航站楼找，不是三个楼都去三层
-| 国际线航站楼 | 海关确认（安检前） |
-| --- | --- |
-| T1 | 中央楼 4 层，找 Customs Tax Refund |
-| T2 | 本馆 3 层，找 Customs Tax Refund |
-| T3 | 本馆 2 层，找税关／Tax Refund |
+- **T1：** 中央楼 4 层，安检前，找 Customs Tax Refund。
+- **T2：** 本馆 3 层，安检前，找 Customs Tax Refund。
+- **T3：** 本馆 2 层，安检前，找税关／Tax Refund。
 
 [成田机场的楼层和点位](https://www.narita-airport.jp/ja/service/exchange/taxrefund/)分别标出了现金机和海关终端。例如 T3 的 CASH JAPAN 在 3 层安检后，不要把这个楼层抄进海关路线；第一站是 2 层。
 
