@@ -14,7 +14,7 @@ featured: false
 title_i18n:
   zh: 茨城袋田瀑布冬季灯光2027：1月几点亮灯，能看到冰瀑吗
 excerpt_i18n:
-  zh: 大子町袋田瀑布的冬季照明至2027年1月31日。整理1月亮灯与隧道时间、季节冰况差异和公交通回程的检查办法。
+  zh: 大子町袋田瀑布的冬季照明至2027年1月31日。整理1月亮灯与隧道时间、季节冰况差异和公共交通返程的检查办法。
 cover_image: /assets/uploads/batch-20261215/ibaraki-fukuroda-waterfall-after-dark-2027.png
 cover_alt: 原创出行说明图：元月每晚 16:30 至 19:00；隧道另有白天开放；冰瀑不保证。非实拍、非导航地图。
 cover_caption: 万源原创说明图，非实拍、非导航地图。具体条件见正文。
